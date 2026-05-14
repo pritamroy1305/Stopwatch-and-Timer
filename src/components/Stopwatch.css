@@ -1,0 +1,146 @@
+.stopwatch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(170, 59, 255, 0.05) 0%, rgba(192, 132, 252, 0.05) 100%);
+}
+
+.stopwatch-container .title {
+  font-size: 36px;
+  margin-bottom: 48px;
+  color: var(--text-h);
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.time-display {
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  padding: 48px 64px;
+  margin-bottom: 48px;
+  box-shadow: var(--shadow);
+  min-width: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.time-display .time {
+  font-family: var(--mono);
+  font-size: 72px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px rgba(170, 59, 255, 0.2);
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: var(--sans);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 4px 12px rgba(170, 59, 255, 0.3);
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(170, 59, 255, 0.4);
+}
+
+.btn-primary.btn-active {
+  background: var(--accent);
+  box-shadow: 0 0 20px rgba(170, 59, 255, 0.6);
+}
+
+.btn-warning {
+  background: #f59e0b;
+  color: white;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.btn-warning:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(245, 158, 11, 0.4);
+}
+
+.btn-warning.btn-active {
+  background: #f59e0b;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.6);
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: white;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.btn-danger:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(239, 68, 68, 0.4);
+}
+
+.info-text {
+  color: var(--text);
+  font-size: 14px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .stopwatch-container {
+    min-height: 100vh;
+    padding: 16px;
+  }
+
+  .stopwatch-container .title {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+
+  .time-display {
+    padding: 32px 40px;
+    min-width: 280px;
+  }
+
+  .time-display .time {
+    font-size: 56px;
+  }
+
+  .controls {
+    gap: 8px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
